@@ -1,0 +1,22 @@
+[
+  {
+    "path": "FormalConjectures/OEIS/104320.lean",
+    "theorem": "OeisA104320.conjecture",
+    "hints": "Focus on digits in base 3 of 2^n; check small cases or structural invariants."
+  },
+  {
+    "path": "FormalConjectures/OEIS/109908.lean",
+    "theorem": "OeisA109908.conjecture",
+    "hints": "Show existence of k in [1, n/2] such that k*(n-k)-1 is prime."
+  },
+  {
+    "path": "FormalConjectures/OEIS/109909.lean",
+    "theorem": "OeisA109909.conjecture",
+    "hints": "Equivalent to finding at least one prime of the form k*(n-k)-1 for 1 <= k < n."
+  },
+  {
+    "path": "FormalConjectures/Arxiv/2607.08630/BalisterGyoriSchelp.lean",
+    "theorem": "Arxiv.«2607.08630».balister_gyori_schelp_conjecture",
+    "hints": "Use induction on s >= 2 over F_2^s; handle constant vector case, s=2, and paired/distinct s=3 reductions."
+  }
+]
