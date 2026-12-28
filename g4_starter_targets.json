@@ -1,5 +1,10 @@
 [
   {
+    "path": "FormalConjectures/Wikipedia/WeighingMatrix.lean",
+    "theorem": "WeighingMatrix.weighing_matrix_conjecture",
+    "hints": "Use block-diagonal repetition (prodFinEquiv + blockRepeatMat) and Kronecker product (kronMat) with explicit W(4,3), W(4,4), W(8,5), W(8,7) to cover all w <= 4 (order 4m) and w <= 8 (order 8m); general w <= 4m requires Hadamard-type constructions."
+  },
+  {
     "path": "FormalConjectures/OEIS/108866.lean",
     "theorem": "OeisA108866.conjecture",
     "hints": "Use ratExpression n = sum_{k=1}^{n-1} 1/k + sum_{k=1}^{n-1} C(n,k)/k; prime n > 3 gives p^2 | num via k <-> p-k symmetry and Wolstenholme sum_{k=1}^{p-1} k^2 = 0 (mod p); even n > 3 gives odd num; open case is ruling out n^2 | num for odd composite n > 3."
