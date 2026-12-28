@@ -1,5 +1,10 @@
 [
   {
+    "path": "FormalConjectures/OEIS/108866.lean",
+    "theorem": "OeisA108866.conjecture",
+    "hints": "Use ratExpression n = sum_{k=1}^{n-1} 1/k + sum_{k=1}^{n-1} C(n,k)/k; prime n > 3 gives p^2 | num via k <-> p-k symmetry and Wolstenholme sum_{k=1}^{p-1} k^2 = 0 (mod p); even n > 3 gives odd num; open case is ruling out n^2 | num for odd composite n > 3."
+  },
+  {
     "path": "FormalConjectures/OEIS/104320.lean",
     "theorem": "OeisA104320.conjecture",
     "hints": "Focus on digits in base 3 of 2^n; check small cases or structural invariants."
