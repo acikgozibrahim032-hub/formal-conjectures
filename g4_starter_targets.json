@@ -1,5 +1,10 @@
 [
   {
+    "path": "FormalConjectures/Kourovka/1_40.lean",
+    "theorem": "Kourovka.«1.40».kourovka_1_40",
+    "hints": "Every element of a normal Engel subgroup H is Engel in G via engelCommutator_succ_mem_normal and engelCommutator_coe; centralizing normal Engel products and normal abelian products (commutators land in H ∩ K <= Z(G)) are Engel; open step is IsEngelElement (h * k) for general non-nilpotent normal Engel factors."
+  },
+  {
     "path": "FormalConjectures/Wikipedia/WeighingMatrix.lean",
     "theorem": "WeighingMatrix.weighing_matrix_conjecture",
     "hints": "Use block-diagonal repetition (prodFinEquiv + blockRepeatMat) and Kronecker product (kronMat) with explicit W(4,3), W(4,4), W(8,5), W(8,7) to cover all w <= 4 (order 4m) and w <= 8 (order 8m); general w <= 4m requires Hadamard-type constructions."
