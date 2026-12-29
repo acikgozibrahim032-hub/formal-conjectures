@@ -1,5 +1,10 @@
 [
   {
+    "path": "FormalConjectures/ErdosProblems/488.lean",
+    "theorem": "Erdos488.erdos_488",
+    "hints": "Prove singleton A={a} via n < 2(n/a)a and A={a,b} via lcm(a,b) periodicity; prove general lcm(A)|n via countB(qL+r)=q*countB(L)+countB(r) and countB(r) < countB(L) for r < L; open step is general |A| >= 3 with arbitrary m > n >= max A."
+  },
+  {
     "path": "FormalConjectures/Kourovka/1_40.lean",
     "theorem": "Kourovka.«1.40».kourovka_1_40",
     "hints": "Every element of a normal Engel subgroup H is Engel in G via engelCommutator_succ_mem_normal and engelCommutator_coe; centralizing normal Engel products and normal abelian products (commutators land in H ∩ K <= Z(G)) are Engel; open step is IsEngelElement (h * k) for general non-nilpotent normal Engel factors."
